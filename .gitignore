@@ -1,0 +1,18 @@
+
+__pycache__/
+
+*/.DS_Store
+
+/checkpoints/
+/dataset/
+/records/
+/results/
+/test_results/
+/zzz/
+
+result_long_term_forecast.txt
+result_long_term_forecast_recorded.txt
+result_long_term_forecast_ALL.txt
+
+# dataRead.py
+# dataRead_zzz.py
